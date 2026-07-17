@@ -1,0 +1,16 @@
+# Never commit participant-level data (ADNI/OASIS are not redistributable)
+*.csv
+*.tsv
+*.xlsx
+*.nii
+*.nii.gz
+*.dcm
+data/
+pdfs/
+*.pdf
+# Outputs
+*.png
+*.jpg
+__pycache__/
+*.pyc
+.env
